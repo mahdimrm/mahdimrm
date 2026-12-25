@@ -1,41 +1,18 @@
-<h1 align="center">⚡ Hey There, This Is Mehdi Babalui ⚡</h1>
+# Mehdi Babaloui
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="120"/>
-</div>
+**Software Engineer · Backend & Distributed Systems**
 
-<h3 align="center">A Simple BackEnd Developer</h3>
+I have 4+ years of experience building backend systems in C# and .NET. My work spans retail invoicing, secure file transfer, and financial services.
 
-<br/>
+[Portfolio](https://themehdi.tech) · [LinkedIn](https://www.linkedin.com/in/mehdi-babalui-554009260/)
 
-<h1 align="center">🌍 Where You Can Find Me</h1>
+## Selected work
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mahdi-babalui-554009260">
-    <img src="https://img.shields.io/badge/-MehdiBabalui-blue?style=flat&logo=Linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.telegram.me/mehdibabalui">
-    <img src="https://img.shields.io/badge/-MehdiBabalui-green?style=flat&logo=Telegram&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/mehdi.babalui">
-    <img src="https://img.shields.io/badge/-MehdiBabalui-purple?style=flat&logo=Instagram&logoColor=white"/>
-  </a>
-</p>
+- **Retail invoicing.** I built invoice management features and connected them to point-of-sale terminals. I also worked on packaging the service with Docker and deploying it through GitLab CI/CD.
+- **Secure file transfer.** I worked on transfers of files larger than 1 GB between organizations and on hardware-based access controls using ZeroPi.
+- **Installment sales.** I worked on a .NET platform that used RabbitMQ for asynchronous messages, gRPC for direct service calls, and Redis for caching.
 
-<br/>
+## Public code
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahdimrm&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahdimrm&theme=dark&hide_border=false" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahdimrm&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=15" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mahdimrm" />
-</p>
+- [Kitchen-Storage](https://github.com/Ftmco/Kitchen-Storage) — I contributed inventory models, services, and API endpoints to this shared C# project. [Browse my contributions](https://github.com/Ftmco/Kitchen-Storage/commits/main/?author=mahdimrm).
+- [MinimalApi](https://github.com/mahdimrm/MinimalApi) — A small ASP.NET Core example of separating reads and writes. Compare the [create handler](https://github.com/mahdimrm/MinimalApi/blob/master/Src/02.Application/ApplicationService/Todo/Commands/CreateTodo/CreateTodoItemCommandHandler.cs), which records a domain event, with the [list query](https://github.com/mahdimrm/MinimalApi/blob/master/Src/02.Application/ApplicationService/Todo/Queries/GetTodo/GetTodo.cs), which selects only the fields needed for the response.
